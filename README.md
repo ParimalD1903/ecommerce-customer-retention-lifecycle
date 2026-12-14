@@ -17,19 +17,19 @@ Headline revenue totals and static churn rates often hide underlying customer he
 
 ### 1. Executive Home & Metric Glossary
 Provides structured navigation across report views alongside clear business definitions for Churn %, Recency, Frequency, Monetary Value, and Average Customer Value.
-![Home Page](images/01_home.png)
+![Home Page](ecommerce-customer-retention-lifecycle/images/01_home.jpg)
 
 ### 2. Business Overview
 Tracks total customers (5,881), total revenue ($17.4M), overall churn rate (50.86%), average customer value ($2,954), and revenue distribution across customer segments and time periods.
-![Business Overview](images/02_business_overview.png)
+![Business Overview](ecommerce-customer-retention-lifecycle/images/02_business_overview.png)
 
 ### 3. RFM Segmentation
 Segments the customer base into **Champions, Loyal, At Risk, Lost, Needs Attention, and New** using 1–5 R/F/M scoring to prioritize retention and win-back outreach.
-![RFM Segmentation](images/03_rfm_segmentation.png)
+![RFM Segmentation](ecommerce-customer-retention-lifecycle/images/03_rfm_segmentation.png)
 
 ### 4. Cohort Retention & Lifecycle (Custom Extension)
 Replaces static churn-over-time views with a dynamic **Month 0–12 Cohort Retention Heatmap** and a **New vs. Returning Revenue** trend, sliceable by `Country` and `Segment`.
-![Cohort Retention & Lifecycle](images/04_cohort_retention_lifecycle.png)
+![Cohort Retention & Lifecycle](ecommerce-customer-retention-lifecycle/images/04_cohort_retention_lifecycle.png)
 
 ---
 
