@@ -25,11 +25,11 @@ Tracks total customers (5,881), total revenue ($17.4M), overall churn rate (50.8
 
 ### 3. RFM Segmentation
 Segments the customer base into **Champions, Loyal, At Risk, Lost, Needs Attention, and New** using 1–5 R/F/M scoring to prioritize retention and win-back outreach.
-![RFM Segmentation](images/03_rfm_segmentation.jpg)
+![RFM Segmentation](images/03_rfm_analysis.jpg)
 
 ### 4. Cohort Retention & Lifecycle (Custom Extension)
 Replaces static churn-over-time views with a dynamic **Month 0–12 Cohort Retention Heatmap** and a **New vs. Returning Revenue** trend, sliceable by `Country` and `Segment`.
-![Cohort Retention & Lifecycle](images/04_cohort_retention_lifecycle.jpg)
+![Cohort Retention & Lifecycle](images/04_cohort_retention.jpg)
 
 ---
 
